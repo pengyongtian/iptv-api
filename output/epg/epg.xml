@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261207233044 +0800">
+<tv date="20261208072921 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -11630,690 +11630,6 @@
 	</programme>
 	<programme channel="CCTV-7" start="20261210000900 +0800" stop="20261210060200 +0800">
 		<title lang="zh">兵器面面观</title>
-	</programme>
-	<channel id="CCTV-8">
-		<display-name lang="zh">CCTV-8</display-name>
-	</channel>
-	<programme channel="CCTV-8" start="20261202000000 +0800" stop="20261202000400 +0800">
-		<title lang="zh">开始</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202044000 +0800" stop="20261202044200 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202044200 +0800" stop="20261202052800 +0800">
-		<title lang="zh">妈妈在等你(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202052800 +0800" stop="20261202061400 +0800">
-		<title lang="zh">妈妈在等你(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202061400 +0800" stop="20261202070200 +0800">
-		<title lang="zh">妈妈在等你(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202070200 +0800" stop="20261202074900 +0800">
-		<title lang="zh">妈妈在等你(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202074900 +0800" stop="20261202084500 +0800">
-		<title lang="zh">叛逆者(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202084500 +0800" stop="20261202094100 +0800">
-		<title lang="zh">叛逆者(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202094100 +0800" stop="20261202103800 +0800">
-		<title lang="zh">叛逆者(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202103800 +0800" stop="20261202113500 +0800">
-		<title lang="zh">叛逆者(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202113500 +0800" stop="20261202122100 +0800">
-		<title lang="zh">叛逆者(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202122100 +0800" stop="20261202123600 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202161900 +0800" stop="20261202162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202182000 +0800" stop="20261202182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202191800 +0800" stop="20261202192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202192500 +0800" stop="20261202193000 +0800">
-		<title lang="zh">本集提要:两京十五日(25)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202193000 +0800" stop="20261202202700 +0800">
-		<title lang="zh">两京十五日(25)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202202700 +0800" stop="20261202203200 +0800">
-		<title lang="zh">本集提要:两京十五日(26)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202203200 +0800" stop="20261202212800 +0800">
-		<title lang="zh">两京十五日(26)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202212800 +0800" stop="20261202213300 +0800">
-		<title lang="zh">本集提要:主角(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202213300 +0800" stop="20261202222300 +0800">
-		<title lang="zh">主角(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202222300 +0800" stop="20261202222500 +0800">
-		<title lang="zh">本集提要:主角(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261202222500 +0800" stop="20261202231500 +0800">
-		<title lang="zh">主角(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203000000 +0800" stop="20261203000400 +0800">
-		<title lang="zh">开始</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203044000 +0800" stop="20261203044200 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203044200 +0800" stop="20261203052800 +0800">
-		<title lang="zh">妈妈在等你(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203052800 +0800" stop="20261203061400 +0800">
-		<title lang="zh">妈妈在等你(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203061400 +0800" stop="20261203070200 +0800">
-		<title lang="zh">妈妈在等你(15)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203070200 +0800" stop="20261203074900 +0800">
-		<title lang="zh">妈妈在等你(16)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203074900 +0800" stop="20261203084500 +0800">
-		<title lang="zh">叛逆者(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203084500 +0800" stop="20261203094100 +0800">
-		<title lang="zh">叛逆者(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203094100 +0800" stop="20261203103800 +0800">
-		<title lang="zh">叛逆者(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203103800 +0800" stop="20261203113500 +0800">
-		<title lang="zh">叛逆者(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203113500 +0800" stop="20261203122100 +0800">
-		<title lang="zh">叛逆者(15)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203122100 +0800" stop="20261203123600 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203161900 +0800" stop="20261203162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203172600 +0800" stop="20261203182000 +0800">
-		<title lang="zh">火红年华(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203182000 +0800" stop="20261203182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203182800 +0800" stop="20261203191800 +0800">
-		<title lang="zh">火红年华(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203191800 +0800" stop="20261203192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203192500 +0800" stop="20261203193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203193000 +0800" stop="20261203202700 +0800">
-		<title lang="zh">此刻的生活(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203202700 +0800" stop="20261203203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203203200 +0800" stop="20261203212800 +0800">
-		<title lang="zh">此刻的生活(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203212800 +0800" stop="20261203213300 +0800">
-		<title lang="zh">本集提要:主角(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203213300 +0800" stop="20261203222300 +0800">
-		<title lang="zh">主角(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203222300 +0800" stop="20261203222500 +0800">
-		<title lang="zh">本集提要:主角(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261203222500 +0800" stop="20261203231500 +0800">
-		<title lang="zh">主角(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204044000 +0800" stop="20261204044200 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204044200 +0800" stop="20261204052800 +0800">
-		<title lang="zh">妈妈在等你(17)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204052800 +0800" stop="20261204061400 +0800">
-		<title lang="zh">妈妈在等你(18)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204061400 +0800" stop="20261204070200 +0800">
-		<title lang="zh">妈妈在等你(19)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204070200 +0800" stop="20261204074900 +0800">
-		<title lang="zh">妈妈在等你(20)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204074900 +0800" stop="20261204084500 +0800">
-		<title lang="zh">叛逆者(16)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204084500 +0800" stop="20261204094100 +0800">
-		<title lang="zh">叛逆者(17)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204094100 +0800" stop="20261204103800 +0800">
-		<title lang="zh">叛逆者(18)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204103800 +0800" stop="20261204113500 +0800">
-		<title lang="zh">叛逆者(19)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204113500 +0800" stop="20261204122100 +0800">
-		<title lang="zh">叛逆者(20)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204122100 +0800" stop="20261204123600 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204161900 +0800" stop="20261204162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204162400 +0800" stop="20261204172600 +0800">
-		<title lang="zh">火红年华(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204172600 +0800" stop="20261204182000 +0800">
-		<title lang="zh">火红年华(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204182000 +0800" stop="20261204182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204182800 +0800" stop="20261204191800 +0800">
-		<title lang="zh">火红年华(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204191800 +0800" stop="20261204192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204192500 +0800" stop="20261204193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204193000 +0800" stop="20261204202700 +0800">
-		<title lang="zh">此刻的生活(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204202700 +0800" stop="20261204203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204203200 +0800" stop="20261204212800 +0800">
-		<title lang="zh">此刻的生活(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204212800 +0800" stop="20261204213300 +0800">
-		<title lang="zh">本集提要:疾风劲草(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204213300 +0800" stop="20261204222300 +0800">
-		<title lang="zh">疾风劲草(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204222300 +0800" stop="20261204222500 +0800">
-		<title lang="zh">本集提要:主角(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204222500 +0800" stop="20261204231500 +0800">
-		<title lang="zh">主角(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261204231500 +0800" stop="20261205000400 +0800">
-		<title lang="zh">主角(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205044000 +0800" stop="20261205044200 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205044200 +0800" stop="20261205052800 +0800">
-		<title lang="zh">妈妈在等你(21)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205052800 +0800" stop="20261205061400 +0800">
-		<title lang="zh">妈妈在等你(22)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205061400 +0800" stop="20261205070200 +0800">
-		<title lang="zh">妈妈在等你(23)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205070200 +0800" stop="20261205074900 +0800">
-		<title lang="zh">妈妈在等你(24)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205074900 +0800" stop="20261205084500 +0800">
-		<title lang="zh">叛逆者(21)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205084500 +0800" stop="20261205094100 +0800">
-		<title lang="zh">叛逆者(22)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205094100 +0800" stop="20261205103800 +0800">
-		<title lang="zh">叛逆者(23)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205103800 +0800" stop="20261205113500 +0800">
-		<title lang="zh">叛逆者(24)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205113500 +0800" stop="20261205122100 +0800">
-		<title lang="zh">叛逆者(25)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205122100 +0800" stop="20261205123600 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205161900 +0800" stop="20261205162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205162400 +0800" stop="20261205172600 +0800">
-		<title lang="zh">火红年华(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205172600 +0800" stop="20261205182000 +0800">
-		<title lang="zh">火红年华(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205182000 +0800" stop="20261205182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205182800 +0800" stop="20261205191800 +0800">
-		<title lang="zh">火红年华(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205191800 +0800" stop="20261205192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205192500 +0800" stop="20261205193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205193000 +0800" stop="20261205202700 +0800">
-		<title lang="zh">此刻的生活(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205202700 +0800" stop="20261205203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205203200 +0800" stop="20261205212800 +0800">
-		<title lang="zh">此刻的生活(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205212800 +0800" stop="20261205213300 +0800">
-		<title lang="zh">本集提要:疾风劲草(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205213300 +0800" stop="20261205222300 +0800">
-		<title lang="zh">疾风劲草(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205222300 +0800" stop="20261205222500 +0800">
-		<title lang="zh">本集提要:主角(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205222500 +0800" stop="20261205231500 +0800">
-		<title lang="zh">主角(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261205231500 +0800" stop="20261206000000 +0800">
-		<title lang="zh">主角(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206000000 +0800" stop="20261206000400 +0800">
-		<title lang="zh">开始</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206044000 +0800" stop="20261206044200 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206044200 +0800" stop="20261206052800 +0800">
-		<title lang="zh">妈妈在等你(25)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206052800 +0800" stop="20261206061400 +0800">
-		<title lang="zh">妈妈在等你(26)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206061400 +0800" stop="20261206070200 +0800">
-		<title lang="zh">妈妈在等你(27)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206070200 +0800" stop="20261206074900 +0800">
-		<title lang="zh">妈妈在等你(28)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206074900 +0800" stop="20261206084500 +0800">
-		<title lang="zh">叛逆者(26)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206084500 +0800" stop="20261206094100 +0800">
-		<title lang="zh">叛逆者(27)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206094100 +0800" stop="20261206103800 +0800">
-		<title lang="zh">叛逆者(28)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206103800 +0800" stop="20261206113500 +0800">
-		<title lang="zh">叛逆者(29)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206113500 +0800" stop="20261206122100 +0800">
-		<title lang="zh">叛逆者(30)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206122100 +0800" stop="20261206123600 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206161900 +0800" stop="20261206162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206162400 +0800" stop="20261206172600 +0800">
-		<title lang="zh">火红年华(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206172600 +0800" stop="20261206182000 +0800">
-		<title lang="zh">火红年华(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206182000 +0800" stop="20261206182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206182800 +0800" stop="20261206191800 +0800">
-		<title lang="zh">火红年华(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206191800 +0800" stop="20261206192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206192500 +0800" stop="20261206193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206193000 +0800" stop="20261206202700 +0800">
-		<title lang="zh">此刻的生活(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206202700 +0800" stop="20261206203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206203200 +0800" stop="20261206212800 +0800">
-		<title lang="zh">此刻的生活(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206212800 +0800" stop="20261206213300 +0800">
-		<title lang="zh">本集提要:疾风劲草(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206213300 +0800" stop="20261206222500 +0800">
-		<title lang="zh">疾风劲草(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206222500 +0800" stop="20261206231300 +0800">
-		<title lang="zh">剧说很好看</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261206231300 +0800" stop="20261207000000 +0800">
-		<title lang="zh">剧说很好看</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207000000 +0800" stop="20261207000100 +0800">
-		<title lang="zh">开始</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207043700 +0800" stop="20261207043900 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207043900 +0800" stop="20261207044100 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207044100 +0800" stop="20261207052700 +0800">
-		<title lang="zh">妈妈在等你(29)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207052700 +0800" stop="20261207061300 +0800">
-		<title lang="zh">妈妈在等你(30)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207061300 +0800" stop="20261207070000 +0800">
-		<title lang="zh">妈妈在等你(31)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207070000 +0800" stop="20261207074800 +0800">
-		<title lang="zh">妈妈在等你(32)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207074800 +0800" stop="20261207084300 +0800">
-		<title lang="zh">叛逆者(31)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207084300 +0800" stop="20261207094000 +0800">
-		<title lang="zh">叛逆者(32)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207094000 +0800" stop="20261207103700 +0800">
-		<title lang="zh">叛逆者(33)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207103700 +0800" stop="20261207113400 +0800">
-		<title lang="zh">叛逆者(34)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207113400 +0800" stop="20261207122000 +0800">
-		<title lang="zh">叛逆者(35)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207122000 +0800" stop="20261207123500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207161900 +0800" stop="20261207162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207162400 +0800" stop="20261207172600 +0800">
-		<title lang="zh">火红年华(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207172600 +0800" stop="20261207182000 +0800">
-		<title lang="zh">火红年华(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207182000 +0800" stop="20261207182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207182800 +0800" stop="20261207191800 +0800">
-		<title lang="zh">火红年华(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207191800 +0800" stop="20261207192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207192500 +0800" stop="20261207193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207193000 +0800" stop="20261207202700 +0800">
-		<title lang="zh">此刻的生活(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207202700 +0800" stop="20261207203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207203200 +0800" stop="20261207213000 +0800">
-		<title lang="zh">此刻的生活(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207213000 +0800" stop="20261207213500 +0800">
-		<title lang="zh">本集提要:疾风劲草(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207213500 +0800" stop="20261207222500 +0800">
-		<title lang="zh">疾风劲草(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207222500 +0800" stop="20261207222700 +0800">
-		<title lang="zh">本集提要:主角(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207222700 +0800" stop="20261207231700 +0800">
-		<title lang="zh">主角(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261207231700 +0800" stop="20261208000500 +0800">
-		<title lang="zh">主角(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208005100 +0800" stop="20261208013700 +0800">
-		<title lang="zh">黑白禁区(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208005100 +0800" stop="20261208013700 +0800">
-		<title lang="zh">黑白禁区(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208013700 +0800" stop="20261208022300 +0800">
-		<title lang="zh">黑白禁区(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208022300 +0800" stop="20261208030900 +0800">
-		<title lang="zh">黑白禁区(3)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208030900 +0800" stop="20261208035500 +0800">
-		<title lang="zh">黑白禁区(4)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208035500 +0800" stop="20261208044100 +0800">
-		<title lang="zh">黑白禁区(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208044100 +0800" stop="20261208044200 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208044200 +0800" stop="20261208044400 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208044400 +0800" stop="20261208053000 +0800">
-		<title lang="zh">妈妈在等你(33)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208053000 +0800" stop="20261208061600 +0800">
-		<title lang="zh">妈妈在等你(34)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208061600 +0800" stop="20261208070400 +0800">
-		<title lang="zh">妈妈在等你(35)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208070400 +0800" stop="20261208075100 +0800">
-		<title lang="zh">妈妈在等你(36)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208075100 +0800" stop="20261208084700 +0800">
-		<title lang="zh">叛逆者(36)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208084700 +0800" stop="20261208094300 +0800">
-		<title lang="zh">叛逆者(37)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208094300 +0800" stop="20261208104000 +0800">
-		<title lang="zh">叛逆者(38)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208104000 +0800" stop="20261208113700 +0800">
-		<title lang="zh">叛逆者(39)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208113700 +0800" stop="20261208122300 +0800">
-		<title lang="zh">叛逆者(40)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208122300 +0800" stop="20261208123900 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208132900 +0800" stop="20261208133400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208152000 +0800" stop="20261208152400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208161900 +0800" stop="20261208162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208162400 +0800" stop="20261208172600 +0800">
-		<title lang="zh">火红年华(15)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208172600 +0800" stop="20261208182000 +0800">
-		<title lang="zh">火红年华(16)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208182000 +0800" stop="20261208182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208182800 +0800" stop="20261208191800 +0800">
-		<title lang="zh">火红年华(17)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208191800 +0800" stop="20261208192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208192500 +0800" stop="20261208193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208193000 +0800" stop="20261208202700 +0800">
-		<title lang="zh">此刻的生活(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208202700 +0800" stop="20261208203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208203200 +0800" stop="20261208213000 +0800">
-		<title lang="zh">此刻的生活(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208213000 +0800" stop="20261208213500 +0800">
-		<title lang="zh">本集提要:疾风劲草(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208213500 +0800" stop="20261208222500 +0800">
-		<title lang="zh">疾风劲草(5)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208222500 +0800" stop="20261208222700 +0800">
-		<title lang="zh">本集提要:主角(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208222700 +0800" stop="20261208231700 +0800">
-		<title lang="zh">主角(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261208231700 +0800" stop="20261209000500 +0800">
-		<title lang="zh">主角(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209000500 +0800" stop="20261209005100 +0800">
-		<title lang="zh">黑白禁区(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209005100 +0800" stop="20261209013700 +0800">
-		<title lang="zh">黑白禁区(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209005100 +0800" stop="20261209013700 +0800">
-		<title lang="zh">黑白禁区(7)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209013700 +0800" stop="20261209022300 +0800">
-		<title lang="zh">黑白禁区(8)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209022300 +0800" stop="20261209030900 +0800">
-		<title lang="zh">黑白禁区(9)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209030900 +0800" stop="20261209035500 +0800">
-		<title lang="zh">黑白禁区(10)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209035500 +0800" stop="20261209044100 +0800">
-		<title lang="zh">黑白禁区(11)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209044100 +0800" stop="20261209044200 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209044200 +0800" stop="20261209044400 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209044400 +0800" stop="20261209053000 +0800">
-		<title lang="zh">妈妈在等你(37)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209053000 +0800" stop="20261209061600 +0800">
-		<title lang="zh">妈妈在等你(38)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209061600 +0800" stop="20261209070400 +0800">
-		<title lang="zh">妈妈在等你(39)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209070400 +0800" stop="20261209075100 +0800">
-		<title lang="zh">妈妈在等你(40)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209075100 +0800" stop="20261209084700 +0800">
-		<title lang="zh">叛逆者(41)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209084700 +0800" stop="20261209094300 +0800">
-		<title lang="zh">叛逆者(42)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209094300 +0800" stop="20261209104000 +0800">
-		<title lang="zh">叛逆者(43)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209104000 +0800" stop="20261209113700 +0800">
-		<title lang="zh">铁道风云(1)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209113700 +0800" stop="20261209122300 +0800">
-		<title lang="zh">铁道风云(2)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209122300 +0800" stop="20261209123900 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209132900 +0800" stop="20261209133400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209152000 +0800" stop="20261209152400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209161900 +0800" stop="20261209162400 +0800">
-		<title lang="zh">插花</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209162400 +0800" stop="20261209172600 +0800">
-		<title lang="zh">火红年华(18)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209172600 +0800" stop="20261209182000 +0800">
-		<title lang="zh">火红年华(19)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209182000 +0800" stop="20261209182800 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209182800 +0800" stop="20261209191800 +0800">
-		<title lang="zh">火红年华(20)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209191800 +0800" stop="20261209192500 +0800">
-		<title lang="zh">星推荐</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209192500 +0800" stop="20261209193000 +0800">
-		<title lang="zh">本集提要:此刻的生活(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209193000 +0800" stop="20261209202700 +0800">
-		<title lang="zh">此刻的生活(13)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209202700 +0800" stop="20261209203200 +0800">
-		<title lang="zh">本集提要:此刻的生活(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209203200 +0800" stop="20261209213000 +0800">
-		<title lang="zh">此刻的生活(14)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209213000 +0800" stop="20261209213500 +0800">
-		<title lang="zh">本集提要:疾风劲草(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209213500 +0800" stop="20261209222500 +0800">
-		<title lang="zh">疾风劲草(6)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209222500 +0800" stop="20261209222700 +0800">
-		<title lang="zh">本集提要:主角(15)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209222700 +0800" stop="20261209231700 +0800">
-		<title lang="zh">主角(15)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261209231700 +0800" stop="20261210000500 +0800">
-		<title lang="zh">主角(16)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261210000500 +0800" stop="20261210005100 +0800">
-		<title lang="zh">黑白禁区(12)</title>
-	</programme>
-	<programme channel="CCTV-8" start="20261210005100 +0800" stop="20261210013700 +0800">
-		<title lang="zh">黑白禁区(13)</title>
 	</programme>
 	<channel id="CCTV-9">
 		<display-name lang="zh">CCTV-9</display-name>
@@ -28226,6 +27542,237 @@
 	</programme>
 	<programme channel="CCTV-5+" start="20261209233600 +0800" stop="20261209235900 +0800">
 		<title lang="zh">实况录像-2026年ATP年终总决赛 2</title>
+	</programme>
+	<channel id="CCTV-8">
+		<display-name lang="zh">CCTV-8</display-name>
+	</channel>
+	<programme channel="CCTV-8" start="20261208000000 +0800" stop="20261208000500 +0800">
+		<title lang="zh">主角(12)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208000500 +0800" stop="20261208005100 +0800">
+		<title lang="zh">南洋女儿情(40)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208005100 +0800" stop="20261208013700 +0800">
+		<title lang="zh">黑白禁区(1)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208013700 +0800" stop="20261208022300 +0800">
+		<title lang="zh">黑白禁区(2)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208022300 +0800" stop="20261208030900 +0800">
+		<title lang="zh">黑白禁区(3)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208030900 +0800" stop="20261208035500 +0800">
+		<title lang="zh">黑白禁区(4)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208035500 +0800" stop="20261208040000 +0800">
+		<title lang="zh">黑白禁区(5)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208040000 +0800" stop="20261208044400 +0800">
+		<title lang="zh">黑白禁区(5)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208044400 +0800" stop="20261208053000 +0800">
+		<title lang="zh">妈妈在等你(33)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208053000 +0800" stop="20261208061600 +0800">
+		<title lang="zh">妈妈在等你(34)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208061600 +0800" stop="20261208070400 +0800">
+		<title lang="zh">妈妈在等你(35)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208070400 +0800" stop="20261208075100 +0800">
+		<title lang="zh">妈妈在等你(36)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208075100 +0800" stop="20261208080000 +0800">
+		<title lang="zh">叛逆者(36)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208080000 +0800" stop="20261208084700 +0800">
+		<title lang="zh">叛逆者(36)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208084700 +0800" stop="20261208094300 +0800">
+		<title lang="zh">叛逆者(37)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208094300 +0800" stop="20261208104000 +0800">
+		<title lang="zh">叛逆者(38)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208104000 +0800" stop="20261208113700 +0800">
+		<title lang="zh">叛逆者(39)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208113700 +0800" stop="20261208122300 +0800">
+		<title lang="zh">叛逆者(40)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208122300 +0800" stop="20261208123900 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208123900 +0800" stop="20261208132900 +0800">
+		<title lang="zh">无所畏惧之永不放弃(27)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208132900 +0800" stop="20261208133400 +0800">
+		<title lang="zh">插花</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208133400 +0800" stop="20261208143000 +0800">
+		<title lang="zh">无所畏惧之永不放弃(28)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208143000 +0800" stop="20261208152400 +0800">
+		<title lang="zh">无所畏惧之永不放弃(29)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208152400 +0800" stop="20261208161900 +0800">
+		<title lang="zh">无所畏惧之永不放弃(30)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208161900 +0800" stop="20261208162400 +0800">
+		<title lang="zh">插花</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208162400 +0800" stop="20261208172600 +0800">
+		<title lang="zh">火红年华(15)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208172600 +0800" stop="20261208182000 +0800">
+		<title lang="zh">火红年华(16)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208182000 +0800" stop="20261208182800 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208182800 +0800" stop="20261208191800 +0800">
+		<title lang="zh">火红年华(17)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208191800 +0800" stop="20261208192500 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208192500 +0800" stop="20261208193000 +0800">
+		<title lang="zh">本集提要:此刻的生活(11)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208193000 +0800" stop="20261208202700 +0800">
+		<title lang="zh">此刻的生活(11)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208202700 +0800" stop="20261208203200 +0800">
+		<title lang="zh">本集提要:此刻的生活(12)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208203200 +0800" stop="20261208213000 +0800">
+		<title lang="zh">此刻的生活(12)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208213000 +0800" stop="20261208213500 +0800">
+		<title lang="zh">本集提要:疾风劲草(5)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208213500 +0800" stop="20261208222700 +0800">
+		<title lang="zh">疾风劲草(5)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208222700 +0800" stop="20261208231700 +0800">
+		<title lang="zh">主角(13)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261208231700 +0800" stop="20261209000000 +0800">
+		<title lang="zh">主角(14)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209000000 +0800" stop="20261209000500 +0800">
+		<title lang="zh">主角(14)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209000500 +0800" stop="20261209005100 +0800">
+		<title lang="zh">黑白禁区(6)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209005100 +0800" stop="20261209013700 +0800">
+		<title lang="zh">黑白禁区(7)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209013700 +0800" stop="20261209022300 +0800">
+		<title lang="zh">黑白禁区(8)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209022300 +0800" stop="20261209030900 +0800">
+		<title lang="zh">黑白禁区(9)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209030900 +0800" stop="20261209035500 +0800">
+		<title lang="zh">黑白禁区(10)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209035500 +0800" stop="20261209040000 +0800">
+		<title lang="zh">黑白禁区(11)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209040000 +0800" stop="20261209044400 +0800">
+		<title lang="zh">黑白禁区(11)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209044400 +0800" stop="20261209053000 +0800">
+		<title lang="zh">妈妈在等你(37)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209053000 +0800" stop="20261209061600 +0800">
+		<title lang="zh">妈妈在等你(38)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209061600 +0800" stop="20261209070400 +0800">
+		<title lang="zh">妈妈在等你(39)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209070400 +0800" stop="20261209075100 +0800">
+		<title lang="zh">妈妈在等你(40)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209075100 +0800" stop="20261209080000 +0800">
+		<title lang="zh">叛逆者(41)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209080000 +0800" stop="20261209084700 +0800">
+		<title lang="zh">叛逆者(41)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209084700 +0800" stop="20261209094300 +0800">
+		<title lang="zh">叛逆者(42)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209094300 +0800" stop="20261209104000 +0800">
+		<title lang="zh">叛逆者(43)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209104000 +0800" stop="20261209113700 +0800">
+		<title lang="zh">铁道风云(1)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209113700 +0800" stop="20261209122300 +0800">
+		<title lang="zh">铁道风云(2)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209122300 +0800" stop="20261209123900 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209123900 +0800" stop="20261209132900 +0800">
+		<title lang="zh">无所畏惧之永不放弃(31)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209132900 +0800" stop="20261209133400 +0800">
+		<title lang="zh">插花</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209133400 +0800" stop="20261209143000 +0800">
+		<title lang="zh">无所畏惧之永不放弃(32)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209143000 +0800" stop="20261209152400 +0800">
+		<title lang="zh">无所畏惧之永不放弃(33)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209152400 +0800" stop="20261209161900 +0800">
+		<title lang="zh">无所畏惧之永不放弃(34)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209161900 +0800" stop="20261209162400 +0800">
+		<title lang="zh">插花</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209162400 +0800" stop="20261209172600 +0800">
+		<title lang="zh">火红年华(18)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209172600 +0800" stop="20261209182000 +0800">
+		<title lang="zh">火红年华(19)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209182000 +0800" stop="20261209182800 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209182800 +0800" stop="20261209191800 +0800">
+		<title lang="zh">火红年华(20)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209191800 +0800" stop="20261209192500 +0800">
+		<title lang="zh">星推荐</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209192500 +0800" stop="20261209193000 +0800">
+		<title lang="zh">本集提要:此刻的生活(13)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209193000 +0800" stop="20261209202700 +0800">
+		<title lang="zh">此刻的生活(13)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209202700 +0800" stop="20261209203200 +0800">
+		<title lang="zh">本集提要:此刻的生活(14)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209203200 +0800" stop="20261209213000 +0800">
+		<title lang="zh">此刻的生活(14)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209213000 +0800" stop="20261209213500 +0800">
+		<title lang="zh">本集提要:疾风劲草(6)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209213500 +0800" stop="20261209222700 +0800">
+		<title lang="zh">疾风劲草(6)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209222700 +0800" stop="20261209231700 +0800">
+		<title lang="zh">主角(15)</title>
+	</programme>
+	<programme channel="CCTV-8" start="20261209231700 +0800" stop="20261210000000 +0800">
+		<title lang="zh">主角(16)</title>
 	</programme>
 	<channel id="风云足球">
 		<display-name lang="zh">风云足球</display-name>
